@@ -1,0 +1,32 @@
+{
+  "name": "cowork-to-code-bridge",
+  "version": "0.1.0",
+  "description": "Run commands on the user's Mac from inside a Cowork sandbox via a small file-based bridge. Drop-in plugin: paste a URL, follow Cowork's prompts, done.",
+  "author": {
+    "name": "Abhinay Krupa",
+    "url": "https://github.com/abhinaykrupa"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/abhinaykrupa/cowork-to-code-bridge",
+  "repository": "https://github.com/abhinaykrupa/cowork-to-code-bridge",
+  "skills": [
+    {
+      "id": "cowork-to-code-bridge-setup",
+      "path": "skills/setup/SKILL.md"
+    },
+    {
+      "id": "run-on-mac",
+      "path": "skills/run-on-mac/SKILL.md"
+    }
+  ],
+  "lib": {
+    "python_package": "cowork_to_code_bridge",
+    "path": "lib"
+  },
+  "requires": {
+    "python": ">=3.10"
+  },
+  "post_install": {
+    "message": "cowork-to-code-bridge plugin installed. If you haven't already, run the Mac-side installer:\n\n  curl -fsSL https://raw.githubusercontent.com/abhinaykrupa/cowork-to-code-bridge/main/install.sh | bash\n\nThen ask: 'set up the cowork bridge' — I'll verify and confirm."
+  }
+}
