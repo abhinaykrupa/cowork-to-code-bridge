@@ -127,8 +127,7 @@ them the hard way:
 If you find a security issue, **please do not open a public issue.**
 
 - Use GitHub's **[private vulnerability reporting](https://github.com/abhinaykrupa/cowork-to-code-bridge/security/advisories/new)**
-  (Security tab → "Report a vulnerability"), **or**
-- email the maintainer at **2201321+abhinaykrupa@users.noreply.github.com** with `SECURITY` in the subject.
+  (Security tab → "Report a vulnerability").
 
 Please include: what you found, how to reproduce it, and the impact you see. I aim
 to acknowledge within **72 hours** and to ship a fix or a documented mitigation as
